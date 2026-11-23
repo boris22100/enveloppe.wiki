@@ -1,4 +1,4 @@
-### ✉️ Enveloppe (`v0.2.1`)
+### ✉️ Enveloppe (`v0.3.0`)
 
 * **[Accueil](Home)**
 * **[Installation](Installation)**
@@ -14,5 +14,6 @@
 * **[Utilisation](Utilisation)**
   * [Connexion & Multi-comptes](Utilisation#1-connexion-et-multi-comptes)
   * [Messagerie & Dossiers](Utilisation#2-messagerie-et-dossiers)
-  * [Contacts & Calendrier](Utilisation#3-contacts-et-calendrier)
-  * [Sécurité, PWA & Raccourcis](Utilisation#4-securite-pwa-et-raccourcis)
+  * [Filtres serveur (Sieve)](Utilisation#3-filtres-serveur-sieve)
+  * [Contacts & Calendrier](Utilisation#4-contacts-et-calendrier)
+  * [Sécurité, PWA & Raccourcis](Utilisation#5-securite-pwa-et-raccourcis)

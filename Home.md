@@ -1,15 +1,15 @@
 # ✉️ Enveloppe — Documentation
 
-**Enveloppe** est un webmail **PWA** ultraléger et 100 % **JMAP** (*Messagerie, Contacts JSContact, Calendrier JSCalendar*), conçu pour **Stalwart Mail Server** et compatible multi-serveurs.
+**Enveloppe** est un webmail **PWA** ultraléger et 100 % **JMAP** (*Messagerie, Filtres Sieve RFC 9661, Contacts JSContact, Calendrier JSCalendar*), conçu pour **Stalwart Mail Server** et compatible multi-serveurs.
 
 ## Points clés
 
-* **Backend Go *stateless* (BFF)** : aucun volume Docker, aucune base de données intermédiaire. Vos emails, contacts et agendas restent exclusivement sur votre serveur mail.
+* **Backend Go *stateless* (BFF)** : aucun volume Docker, aucune base de données intermédiaire. Vos emails, règles Sieve, contacts et agendas restent exclusivement sur votre serveur mail.
 * **Sécurité par défaut** : sessions chiffrées en **AES-GCM** dans un cookie `HttpOnly` / `Secure` (`SameSite=Lax`), image Distroless `nonroot` en lecture seule (`read_only: true`), validation anti-SSRF sur les endpoints JMAP/OIDC et en-têtes HTTP durcis (`CSP`, `HSTS`, `X-Frame-Options`).
-* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) de **9,9 Mo**, consommation d'environ **6 à 10 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
+* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) de **moins de 10 Mo**, consommation d'environ **6 à 10 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
 
 ## Guides disponibles
 
 1. **[Installation](Installation)** : déploiement Docker Compose sans SSO ou avec OIDC/SSO, et exposition HTTPS derrière un reverse-proxy ou un portail SSO.
 2. **[Configuration](Configuration)** : référence complète du fichier `.env`, configuration Stalwart avec ou sans SSO (mode CIMD zéro-config, pré-enregistrement avec logo, ou client OAuth classique).
-3. **[Utilisation](Utilisation)** : gestion multi-comptes, dossiers et sous-dossiers, actions par lots, contacts, calendrier, sécurité et installation PWA.
+3. **[Utilisation](Utilisation)** : gestion multi-comptes, dossiers et sous-dossiers, éditeur de filtres serveur Sieve, contacts, calendrier, sécurité et installation PWA.

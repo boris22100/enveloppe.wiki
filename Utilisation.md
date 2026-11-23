@@ -23,12 +23,45 @@
   * *Archiver*, *Supprimer* (avec modale de confirmation), *Marquer comme lu / non lu*.
   * *Déplacer vers* (sous-menu de l'arborescence complète).
   * *Marquer comme favori*, *Signaler comme indésirable*.
-  * *Plus d'actions* : *Exporter en `.eml`*, *Imprimer*.
+  * *Plus d'actions* : *Exporter en `.eml`*, *Imprimer*, **⚡ *Créer un filtre*** (ouvre l'éditeur Sieve pré-rempli avec l'expéditeur du message).
 * **Lecture sécurisée** : assainissement HTML via **DOMPurify** et affichage dans une `<iframe>` sandboxée bloquant les images distantes par défaut.
 
 ---
 
-## 3. Contacts et Calendrier
+## 3. Filtres serveur (Sieve)
+
+Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur Sieve repose sur le protocole standard **JMAP Sieve (RFC 9661)** : vos règles sont stockées et exécutées directement par votre serveur Stalwart dès la réception des messages, même lorsque votre navigateur est fermé.
+
+### Gestion multi-scripts
+* La colonne de gauche liste l'ensemble de vos scripts Sieve enregistrés sur le serveur.
+* Cliquez sur **`+ Script`** pour créer un nouveau script nommé (ex. *enveloppe*, *vacances*, *tri-pro*).
+* Un seul script peut être **actif** (`● Actif`) à la fois sur Stalwart : utilisez le bouton **`▶` / `⏸`** pour basculer le script actif ou **`🗑️`** pour supprimer un script (avec confirmation).
+
+### Mode 🧩 Règles visuelles
+* **Conditions** : combinez une ou plusieurs conditions (*Si TOUTES les conditions sont vraies* ou *Si AU MOINS UNE condition est vraie*) sur :
+  * **De (`From`)**, **À / Cc (`To`, `Cc`)**, **Objet (`Subject`)** ou un **En-tête personnalisé** (ex. `List-Id`) avec les opérateurs *contient*, *est exactement* ou *correspond à (`*`, `?`)*.
+  * **Taille du message** (*dépasse* ou *est inférieur à*, ex. `5M`, `500K`).
+* **Actions** : enchaînez une ou plusieurs actions sur les messages correspondants :
+  * 📁 *Déplacer vers le dossier* (liste synchronisée avec vos dossiers et sous-dossiers JMAP).
+  * 📭 *Marquer comme lu* (`\Seen`).
+  * ★ *Ajouter aux favoris* (`\Flagged`).
+  * ↪️ *Transférer à l'adresse* (`redirect`).
+  * 🚫 *Rejeter avec message* (`reject`).
+  * 🛑 *Arrêter les règles suivantes* (`stop`).
+* **Répondeur automatique (Absence / Vacances)** : activez l'extension RFC 5230 `vacation` en un clic en précisant la fréquence d'envoi en jours, l'objet et le texte de réponse.
+
+### Mode `</>` Code Sieve (façon SievePad)
+* **Éditeur complet** avec numérotation des lignes, coloration syntaxique temps réel et indentation par tabulation (`Tab`).
+* **Modèles prêts à l'emploi** en un clic : *Trier les newsletters*, *Notifications auto-lues*, *Répondeur d'absence*, *Transfert avec copie locale*.
+* Si un script contient des instructions Sieve avancées (`elsif`, `envelope`, `regex`, variables...), Enveloppe les détecte et vous invite à éditer le code brut afin de ne rien écraser.
+
+### Validation et sauvegarde
+* **✓ Valider la syntaxe** : envoie le script à Stalwart (`SieveScript/validate`) pour vérifier sa validité avant toute mise en production.
+* **💾 Enregistrer sur Stalwart** : pousse le script sur le serveur (`SieveScript/set`) et l'active automatiquement s'il s'agit de votre script courant.
+
+---
+
+## 4. Contacts et Calendrier
 
 ### Contacts (JSContact)
 * Classement alphabétique automatique et recherche instantanée (nom, email, téléphone).
@@ -42,7 +75,7 @@
 
 ---
 
-## 4. Sécurité, PWA et raccourcis
+## 5. Sécurité, PWA et raccourcis
 
 ### Onglet Sécurité (`🛡️`)
 * **Changement de mot de passe** directement via Stalwart (avec déconnexion immédiate par sécurité).
