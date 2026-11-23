@@ -7,6 +7,7 @@
 | `PUBLIC_APP_URL` | **Oui** | — | URL HTTPS publique de votre instance (sans `/` final), ex. `https://webmail.mondomaine.fr`. |
 | `SESSION_SECRET` | **Oui** | — | Clé de chiffrement AES-GCM des cookies de session (`openssl rand -hex 32` recommandé). |
 | `ALLOWED_JMAP_SERVERS` | Non | `*` | Liste des serveurs JMAP autorisés séparés par des virgules (`mail.dom1.fr,mail.dom2.fr`), ou `*` pour tout serveur externe. Les adresses locales (`localhost`, `127.0.0.0/8`, `::1`, `169.254.0.0/16`) sont systématiquement bloquées. |
+| `OIDC_ISSUER` | Non | *(vide)* | URL de l'issuer OIDC externe (ex. Authentik, Keycloak) lorsque l'authentification n'est pas portée directement par le serveur JMAP. Son domaine est automatiquement autorisé. |
 | `OIDC_USE_CIMD` | Non | `false` | Active le mode **Client ID Metadata Document** : utilise `https://<PUBLIC_APP_URL>/oauth-client.json` comme `client_id`. |
 | `OIDC_CLIENT_ID` | Non | `enveloppe` | Force un `client_id` OAuth2 spécifique (prioritaire sur `OIDC_USE_CIMD`). |
 | `OIDC_CLIENT_SECRET` | Non | *(vide)* | Secret pour un client OAuth confidentiel. À laisser vide pour PKCE public (recommandé). |
@@ -73,3 +74,18 @@ Si vous ne souhaitez pas utiliser CIMD :
    * **Logo** : *(optionnel)* chaîne `data:image/...`
    * **Allowed Scopes** : **Mail**, **Contacts**, **Calendars**
    * **Allowed Grant Types** : **Authorization code**, **Refresh token**
+
+---
+
+## 5. Configuration avec fournisseur OIDC externe (`OIDC_ISSUER`)
+
+Lorsque Stalwart délègue la validation des jetons à un fournisseur d'identité tiers (**Authentik**, **Keycloak**, **Pocket ID**...), renseignez `OIDC_ISSUER` dans votre `.env` :
+
+```env
+OIDC_ISSUER=https://auth.mondomaine.fr/application/o/enveloppe/
+OIDC_CLIENT_ID=<client_id>
+OIDC_CLIENT_SECRET=<client_secret>
+```
+
+* La découverte s'effectue alors sur `<OIDC_ISSUER>/.well-known/openid-configuration` et le domaine de l'issuer est autorisé automatiquement, même lorsque `ALLOWED_JMAP_SERVERS` est restreint.
+* **Côté fournisseur (ex. Authentik)** : déclarez l'URL de redirection `${PUBLIC_APP_URL}/api/auth/oidc/callback` et activez le scope `offline_access` pour permettre le renouvellement silencieux des jetons.
