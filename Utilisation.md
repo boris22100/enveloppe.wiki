@@ -96,11 +96,22 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 * **PWA** : installez Enveloppe depuis le navigateur (Chrome, Edge, Brave, Safari iOS/macOS) pour l'ouvrir dans sa propre fenêtre.
 * **Web Push (`🔔`)** : activez les notifications temps réel depuis le rail latéral (découverte automatique de la clé VAPID exposée par Stalwart).
 
-### Raccourcis clavier
+#### Recherche, filtres et fils de discussion (v0.5.0)
+* Utilisez la barre de recherche pour filtrer instantanément par expéditeur, objet ou aperçu.
+* Basculez les filtres rapides **Non lus**, **📎 PJ** et **Fils** (regroupement par conversation avec sélecteur de messages dans le lecteur).
+
+### Répondre, transférer et signatures par compte
+* Depuis le lecteur de message, utilisez **Répondre**, **Tous** ou **Transférer** pour pré-remplir destinataires, objet et citation.
+* Configurez la **Signature de messagerie** par compte dans l'onglet **Sécurité (`🛡️`)** : elle est insérée automatiquement dans vos nouveaux messages et réponses.
+
+## Raccourcis clavier
 
 | Touche | Action |
 | :---: | :--- |
 | `C` | Nouveau message |
 | `E` | Archiver le message ouvert |
+| `R` | Répondre au message ouvert |
+| `A` | Répondre à tous |
+| `F` | Transférer le message ouvert |
 | `Suppr` | Supprimer le message ouvert (avec confirmation) |
 | `Échap` | Fermer la modale ou le menu contextuel |

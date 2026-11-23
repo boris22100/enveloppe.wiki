@@ -13,3 +13,5 @@
 1. **[Installation](Installation)** : déploiement Docker Compose sans SSO ou avec OIDC/SSO, et exposition HTTPS derrière un reverse-proxy ou un portail SSO.
 2. **[Configuration](Configuration)** : référence complète du fichier `.env`, configuration Stalwart avec ou sans SSO (mode CIMD zéro-config, pré-enregistrement avec logo, ou client OAuth classique).
 3. **[Utilisation](Utilisation)** : gestion multi-comptes, dossiers et sous-dossiers, éditeur de filtres serveur Sieve, contacts, calendrier, thèmes, accessibilité et installation PWA.
+
+* **Ergonomie v0.5.0** : recherche et filtres rapides (*Non lus*, *PJ*), fils de discussion, *Répondre / Répondre à tous / Transférer* (`R` / `A` / `F`) et signatures par compte.
