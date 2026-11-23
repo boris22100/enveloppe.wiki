@@ -5,11 +5,11 @@
 ## Points clés
 
 * **Backend Go *stateless* (BFF)** : aucun volume Docker, aucune base de données intermédiaire. Vos emails, règles Sieve, contacts et agendas restent exclusivement sur votre serveur mail.
-* **Sécurité par défaut** : sessions chiffrées en **AES-GCM** dans un cookie `HttpOnly` / `Secure` (`SameSite=Lax`), image Distroless `nonroot` en lecture seule (`read_only: true`), validation anti-SSRF sur les endpoints JMAP/OIDC et en-têtes HTTP durcis (`CSP`, `HSTS`, `X-Frame-Options`).
-* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) de **9,95 Mo**, consommation de **7,86 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
+* **Sécurité & Accessibilité** : sessions chiffrées en **AES-GCM** dans un cookie `HttpOnly` / `Secure` (`SameSite=Lax`), image Distroless `nonroot` en lecture seule (`read_only: true`), validation anti-SSRF, en-têtes HTTP durcis (`CSP`, `HSTS`, `X-Frame-Options`), focus clavier visible et 3 thèmes (**Abysses**, **Sombre**, **Clair**).
+* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) d'environ **9,95 Mo**, empreinte mémoire d'environ **7,86 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
 
 ## Guides disponibles
 
 1. **[Installation](Installation)** : déploiement Docker Compose sans SSO ou avec OIDC/SSO, et exposition HTTPS derrière un reverse-proxy ou un portail SSO.
 2. **[Configuration](Configuration)** : référence complète du fichier `.env`, configuration Stalwart avec ou sans SSO (mode CIMD zéro-config, pré-enregistrement avec logo, ou client OAuth classique).
-3. **[Utilisation](Utilisation)** : gestion multi-comptes, dossiers et sous-dossiers, éditeur de filtres serveur Sieve, contacts, calendrier, sécurité et installation PWA.
+3. **[Utilisation](Utilisation)** : gestion multi-comptes, dossiers et sous-dossiers, éditeur de filtres serveur Sieve, contacts, calendrier, thèmes, accessibilité et installation PWA.

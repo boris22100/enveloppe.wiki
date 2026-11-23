@@ -75,7 +75,18 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 
 ---
 
-## 5. Sécurité, PWA et raccourcis
+## 5. Thèmes, Accessibilité, PWA et raccourcis
+
+### Thèmes d'affichage (Abysses, Sombre, Clair)
+* Cliquez sur l'icône de thème (`🌊` / `🌙` / `☀️`) dans le rail latéral gauche pour basculer instantanément entre :
+  * **Abysses** : charte pétrole et vert menthe d'origine.
+  * **Sombre** : tons ardoise neutres avec accent vert menthe.
+  * **Clair** : surfaces claires douces adaptées aux environnements lumineux.
+* Le thème choisi est mémorisé automatiquement dans le navigateur.
+
+### Accessibilité (`a11y`) & Ergonomie
+* Panneaux flottants arrondis, typographie lisible et zones d'action élargies.
+* Navigation clavier prise en charge avec indicateur de focus visible (`focus-visible`) et rôles/labels ARIA sur les formulaires, menus et boîtes de dialogue.
 
 ### Onglet Sécurité (`🛡️`)
 * **Changement de mot de passe** directement via Stalwart (avec déconnexion immédiate par sécurité).

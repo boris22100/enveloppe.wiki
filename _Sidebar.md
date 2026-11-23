@@ -1,4 +1,4 @@
-### ✉️ Enveloppe (`v0.3.0`)
+### ✉️ Enveloppe (`v0.4.0`)
 
 * **[Accueil](Home)**
 * **[Installation](Installation)**
@@ -16,4 +16,4 @@
   * [Messagerie & Dossiers](Utilisation#2-messagerie-et-dossiers)
   * [Filtres serveur (Sieve)](Utilisation#3-filtres-serveur-sieve)
   * [Contacts & Calendrier](Utilisation#4-contacts-et-calendrier)
-  * [Sécurité, PWA & Raccourcis](Utilisation#5-securite-pwa-et-raccourcis)
+  * [Thèmes, Accessibilité, PWA & Raccourcis](Utilisation#5-themes-accessibilite-pwa-et-raccourcis)
