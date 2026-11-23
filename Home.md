@@ -6,7 +6,7 @@
 
 * **Backend Go *stateless* (BFF)** : aucun volume Docker, aucune base de données intermédiaire. Vos emails, règles Sieve, contacts et agendas restent exclusivement sur votre serveur mail.
 * **Sécurité & Accessibilité** : sessions chiffrées en **AES-GCM** dans un cookie `HttpOnly` / `Secure` (`SameSite=Lax`), image Distroless `nonroot` en lecture seule (`read_only: true`), validation anti-SSRF, en-têtes HTTP durcis (`CSP`, `HSTS`, `X-Frame-Options`), focus clavier visible et 3 thèmes (**Abysses**, **Sombre**, **Clair**).
-* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) d'environ **9,95 Mo**, empreinte mémoire d'environ **7,86 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
+* **Sobriété numérique (Green-IT)** : image multi-arch (`linux/amd64` et `linux/arm64`) d'environ **9,95 Mo**, empreinte mémoire d'environ **8,04 Mio de RAM** (`0,00 %` CPU au repos) et compression Gzip native.
 
 ## Guides disponibles
 
