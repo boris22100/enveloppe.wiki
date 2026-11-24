@@ -77,9 +77,9 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 
 ## 5. Thèmes, Accessibilité, PWA et raccourcis
 
-### Thèmes d'affichage (Abysses, Sombre, Clair)
+### Thèmes d'affichage (BoWiz, Sombre, Clair)
 * Cliquez sur l'icône de thème (`🌊` / `🌙` / `☀️`) dans le rail latéral gauche pour basculer instantanément entre :
-  * **Abysses** : charte pétrole et vert menthe d'origine.
+  * **BoWiz** : charte pétrole et vert menthe d'origine.
   * **Sombre** : tons ardoise neutres avec accent vert menthe.
   * **Clair** : surfaces claires douces adaptées aux environnements lumineux.
 * Le thème choisi est mémorisé automatiquement dans le navigateur.
@@ -96,7 +96,7 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 * **PWA** : installez Enveloppe depuis le navigateur (Chrome, Edge, Brave, Safari iOS/macOS) pour l'ouvrir dans sa propre fenêtre.
 * **Web Push (`🔔`)** : activez les notifications temps réel depuis le rail latéral (découverte automatique de la clé VAPID exposée par Stalwart).
 
-#### Recherche, filtres et fils de discussion (v0.5.0)
+#### Recherche, filtres et fils de discussion (v0.6.0)
 * Utilisez la barre de recherche pour filtrer instantanément par expéditeur, objet ou aperçu.
 * Basculez les filtres rapides **Non lus**, **📎 PJ** et **Fils** (regroupement par conversation avec sélecteur de messages dans le lecteur).
 
