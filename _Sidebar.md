@@ -1,4 +1,4 @@
-### ✉️ Enveloppe (`v0.7.8`)
+### ✉️ Enveloppe (`v0.7.9`)
 
 * **[Accueil](Home)**
 * **[Installation](Installation)**
