@@ -1,8 +1,8 @@
-# Enveloppe — Wiki (v0.6.3)
+# Enveloppe — Wiki (v0.7.0)
 
 Webmail et suite collaborative légère (Messagerie, Contacts, Calendrier, Filtres Sieve, Sécurité) bâtie sur **JMAP** (Stalwart), un **BFF Go stateless** et un frontend **Svelte** en **PWA**.
 
-## Points clés de la v0.6.3
+## Points clés de la v0.7.0
 * **Barre latérale** ouverte par défaut après connexion, avec mémorisation de l'état et thèmes **BoWiz**, **Sombre** et **Clair**.
 * **Contacts** : clic sur une adresse e-mail ouvrant *Nouveau message* pré-rempli, et bouton crayon (`✏️`) par ligne pour modifier un contact.
 * **Calendrier** : génération et envoi automatique de `invitation.ics` (`METHOD:REQUEST`) à la création avec participants, et `METHOD:CANCEL` lors de la suppression d'un événement avec participants.
