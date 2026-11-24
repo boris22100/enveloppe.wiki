@@ -12,3 +12,8 @@ Webmail et suite collaborative légère (Messagerie, Contacts, Calendrier, Filtr
 * **Interface Sieve modulaire** : extraction de `SieveRuleCard`, `SieveCodeEditor`, `SieveVacationCard`, `SieveTemplatesBar` et `SieveNewScriptModal`.
 * **Accessibilité & sécurité** : association explicite des labels/interactions clavier, CSP stricte (`script-src 'self'`), garde SSRF et image `distroless` (< 10 Mo).
 * **Tests & maintenance** : exécution des tests unitaires Go et frontend en CI, sans création automatique de PR Dependabot.
+
+## Audit Sécurité, Green IT & Accessibilité (v0.7.9)
+* **Sécurité** : 0 secret Gitleaks, 0 vulnérabilité `govulncheck` / `npm audit` / Trivy (`CRITICAL, HIGH`), conteneur `nonroot` (`65532`) + `ReadOnlyRootfs: true` et en-têtes de sécurité HTTP en place.
+* **Green IT** : image de **9.97 MB** et empreinte mémoire d'environ **6.63 MiB** (`0.00%` CPU au repos).
+* **Accessibilité (A11y)** : 0 warning Svelte A11y, 0 image sans `alt`, 0 bouton sans libellé et `aria-label` explicites sur les `<input type="file">` masqués.
