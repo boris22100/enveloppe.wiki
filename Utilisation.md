@@ -96,7 +96,7 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 * **PWA** : installez Enveloppe depuis le navigateur (Chrome, Edge, Brave, Safari iOS/macOS) pour l'ouvrir dans sa propre fenêtre.
 * **Web Push (`🔔`)** : activez les notifications temps réel depuis le rail latéral (découverte automatique de la clé VAPID exposée par Stalwart).
 
-#### Recherche, filtres et fils de discussion (v0.7.4)
+#### Recherche, filtres et fils de discussion (v0.7.5)
 * Utilisez la barre de recherche pour filtrer instantanément par expéditeur, objet ou aperçu.
 * Basculez les filtres rapides **Non lus**, **📎 PJ** et **Fils** (regroupement par conversation avec sélecteur de messages dans le lecteur).
 
@@ -116,11 +116,11 @@ Accessible depuis l'onglet **`⚡ Filtres`** dans le rail de gauche, l'éditeur 
 | `Suppr` | Supprimer le message ouvert (avec confirmation) |
 | `Échap` | Fermer la modale ou le menu contextuel |
 
-### Thèmes et écran de connexion (v0.7.4)
+### Thèmes et écran de connexion (v0.7.5)
 * Trois thèmes disponibles : **BoWiz**, **Sombre** et **Clair**.
 * L'écran de connexion affiche la mention *Enveloppe par BoWiz* ainsi que l'accès direct aux **Mentions légales** et à la **Politique de confidentialité**.
 
-## Nouveautés d'usage (v0.7.4)
+## Nouveautés d'usage (v0.7.5)
 
 * **Barre latérale** : reste ouverte par défaut après connexion ; vous pouvez la replier à tout moment (préférence conservée localement).
 * **Écran de connexion** : accès direct aux **Mentions légales** et à la **Politique de confidentialité**.
