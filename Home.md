@@ -17,3 +17,8 @@ Webmail et suite collaborative légère (Messagerie, Contacts, Calendrier, Filtr
 * **Sécurité** : 0 secret Gitleaks, 0 vulnérabilité `govulncheck` / `npm audit` / Trivy (`CRITICAL, HIGH`), conteneur `nonroot` (`65532`) + `ReadOnlyRootfs: true` et en-têtes de sécurité HTTP en place.
 * **Green IT** : image de **9.97 MB** et empreinte mémoire d'environ **6.63 MiB** (`0.00%` CPU au repos).
 * **Accessibilité (A11y)** : 0 warning Svelte A11y, 0 image sans `alt`, 0 bouton sans libellé et `aria-label` explicites sur les `<input type="file">` masqués.
+
+## Nouveautés v0.7.10
+* **Sécurité & tests** : blocage SSRF RFC1918 / IPv6 privé (`IsSafeExternalURL`), tests `crypto/vault_test.go`, `tsc --noEmit`, Vitest et tests Go en CI.
+* **Calendrier (.ics) & Sieve** : fin du double envoi et du code mort dans `CalendarView.svelte`, `SEQUENCE` sur `CANCEL`, erreur d'annulation visible et prise en charge des règles Stalwart.
+* **Interface & Green IT** : version `v0.7.10` en haut à gauche, `aria-label` sur les champs fichiers masqués et image `distroless` de **9,97 Mo**.
