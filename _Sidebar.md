@@ -1,4 +1,4 @@
-### ✉️ Enveloppe (`v0.8.8`)
+### ✉️ Enveloppe (`v0.8.9`)
 
 - **[Accueil](Home)**
 - **[Installation](Installation)**
@@ -18,5 +18,6 @@
   - [Contacts & Calendrier](Utilisation#4-contacts-et-calendrier)
   - [Thèmes, Accessibilité, PWA & Raccourcis](Utilisation#5-themes-accessibilite-pwa-et-raccourcis)
 - **Notes de version**
+  - [Version 0.8.9](Release-0.8.9)
   - [Version 0.8.8](Release-0.8.8)
   - [Version 0.8.7](Release-0.8.7)
