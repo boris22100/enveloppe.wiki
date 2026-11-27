@@ -15,3 +15,7 @@
 - **Édition directe des participants** : badges avec retrait rapide en un clic et persistance des destinataires lors de l'enregistrement.
 - **Bouton d'édition (`✏️`)** : accessible sur les événements en vues mois, semaine, journée et dans la modale de détail.
 - **Persistance de la vue (`F5`)** : la vue active (`month`, `week` ou `day`) est mémorisée dans `localStorage` sous la clé `enveloppe_calendar_view_v1`.
+
+## Suivi des tâches (`JSCalendar`)
+- **Filtrage rapide** : sélecteur *Toutes*, *À faire* et *Terminées* dans l'en-tête du calendrier.
+- **Bascule d'état** : bouton **Terminée / À faire** (et raccourci d'action en vue mois, jour et modale de détail) mettant à jour l'état de la tâche via `updateEvent`.

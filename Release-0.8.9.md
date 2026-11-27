@@ -1,5 +1,5 @@
 # Version 0.8.9
 
-- **Annulation d'envoi différée (*Undo Send*)** : file d'envoi différée sur 5 s (`undoSend.ts`) avec annulation avant exécution JMAP et envoi immédiat (`flushNow`).
-- **Fils de discussion & tâches (`JSCalendar`)** : sélection du dernier message non lu pour répondre dans un fil, cumul des pièces jointes par fil et bascule/filtrage d'avancement des tâches (`threadHelpers.ts`).
-- **Qualité & tests** : 11 suites Vitest (32 tests) et tests Go `httptest` sur les routes `/api/auth/logout` et `/api/jmap/session`.
+- **Annulation d'envoi différée (*Undo Send*)** : file d'envoi différée sur 5 s (`undoSend.ts`) intégrée dans `App.svelte` avec bouton **Annuler** (réouverture du compositeur avec les champs conservés) ou envoi JMAP à l'échéance.
+- **Calendrier & tâches (`JSCalendar`)** : filtre *Toutes / À faire / Terminées* et bouton de bascule *Terminée / À faire* sur chaque tâche (vue mois, vue jour et détail) dans `CalendarView.svelte`.
+- **Fils de discussion & tests** : helpers de ciblage du dernier message non lu et cumul des pièces jointes (`threadHelpers.ts`), 11 suites Vitest (32 tests) et couverture HTTP Go (`httptest`) sur `/api/auth/logout` et `/api/jmap/session`.
