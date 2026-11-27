@@ -8,3 +8,5 @@ Webmail et suite collaborative légère (Messagerie, Contacts, Calendrier, Filtr
 * **Application 100 % française, version dynamique & backend** : interface entièrement en français, endpoint `/api/version` avec repli `__APP_VERSION__`, et extraction des handlers HTTP vers `backend/internal/httpapi`.
 
 - [Version 0.8.7](Release-0.8.7)
+
+- [Version 0.8.8](Release-0.8.8)
