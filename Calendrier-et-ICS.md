@@ -19,3 +19,7 @@
 ## Suivi des tâches (`JSCalendar`)
 - **Filtrage rapide** : sélecteur *Toutes*, *À faire* et *Terminées* dans l'en-tête du calendrier.
 - **Bascule d'état** : bouton **Terminée / À faire** (et raccourci d'action en vue mois, jour et modale de détail) mettant à jour l'état de la tâche via `updateEvent`.
+
+## Récurrence & durée à la création
+- **Récurrence (`recurrenceRules`)** : sélection rapide *Aucune*, *Quotidienne*, *Hebdomadaire*, *Mensuelle* ou *Annuelle*.
+- **Durée (`duration`)** : saisie en minutes (format ISO `PTnM` appliqué lors de l'enregistrement si différent de 60 min).

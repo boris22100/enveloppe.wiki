@@ -12,3 +12,4 @@ Webmail et suite collaborative légère (**Messagerie**, **Contacts**, **Calendr
 - [Version 0.8.9](Release-0.8.9)
 - [Version 0.8.8](Release-0.8.8)
 - [Version 0.8.7](Release-0.8.7)
+- **v0.9.0** : ciblage du dernier message non lu et cumul des pièces jointes dans les fils (`threadHelpers.ts` / `App.svelte`), sélecteur de récurrence et durée d'événement dans le calendrier (`CalendarView.svelte`).
