@@ -1,4 +1,4 @@
-# Enveloppe — Wiki (`v0.8.9`)
+# Enveloppe — Wiki (`v0.10.3`)
 
 Webmail et suite collaborative légère (**Messagerie**, **Contacts**, **Calendrier**, **Filtres Sieve**, **Sécurité**) bâtie sur **JMAP** (Stalwart), un **BFF Go stateless** et un frontend **Svelte** en **PWA**.
 
@@ -9,6 +9,7 @@ Webmail et suite collaborative légère (**Messagerie**, **Contacts**, **Calendr
 - **Lecteur HTML sombre** : assombrissement adaptatif des fonds clairs inline (`hex`, `rgb()`, `rgba()`, `hsl()`) dans `buildSandboxedEmailDoc`.
 
 ## Notes de version
+- [Version 0.10.3](Release-0.10.3)
 - [Version 0.8.9](Release-0.8.9)
 - [Version 0.8.8](Release-0.8.8)
 - [Version 0.8.7](Release-0.8.7)
