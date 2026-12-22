@@ -1,4 +1,4 @@
-### ✉️ Enveloppe (`v0.10.4`)
+### ✉️ Enveloppe (`v1.1.1`)
 
 - **[Accueil](Home)**
 - **[Installation](Installation)**
@@ -11,16 +11,20 @@
   - [Sans SSO](Configuration#2-configuration-sans-sso)
   - [Avec SSO (Stalwart CIMD)](Configuration#3-configuration-avec-sso--mode-cimd-stalwart)
   - [Avec SSO (Client OAuth classique)](Configuration#4-configuration-avec-sso--client-oauth-classique)
+  - [OIDC externe (Authentik, Keycloak)](Configuration#5-configuration-avec-fournisseur-oidc-externe-oidc_issuer)
+  - [Logs & diagnostic OIDC](Configuration#6-logs-et-diagnostic-oidc-log_level)
 - **[Utilisation](Utilisation)**
   - [Connexion & Multi-comptes](Utilisation#1-connexion-et-multi-comptes)
   - [Messagerie & Dossiers](Utilisation#2-messagerie-et-dossiers)
   - [Filtres serveur (Sieve)](Utilisation#3-filtres-serveur-sieve)
   - [Contacts & Calendrier](Utilisation#4-contacts-et-calendrier)
   - [Thèmes, Accessibilité, PWA & Raccourcis](Utilisation#5-themes-accessibilite-pwa-et-raccourcis)
+- **[Calendrier & `.ics`](Calendrier-et-ICS)**
+- **[Sécurité & Sobriété](Sécurité)**
+- **[CI/CD, Qualité & Green IT](CI-CD-Quality-GreenIT-A11y)**
+- **[Démarche & Architecture](Démarche-et-Architecture)**
 - **Notes de version**
+  - [Version 1.1.1](Release-1.1.1)
+  - [Version 1.1.0](Release-1.1.0)
   - [Version 0.10.4](Release-0.10.4)
   - [Version 0.10.3](Release-0.10.3)
-  - [Version 0.8.9](Release-0.8.9)
-  - [Version 0.8.8](Release-0.8.8)
-  - [Version 0.8.7](Release-0.8.7)
-* [[Démarche & Architecture|Démarche-et-Architecture]]
